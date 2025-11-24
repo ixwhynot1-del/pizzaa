@@ -1,0 +1,400 @@
+body {
+  font-family: 'Rubik', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1C1C1C;
+  background: #fff;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255,244,230,0.95); 
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  z-index: 3;  
+  box-shadow: 0 2px 6px black;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  font-family: "Pacifico", cursive;
+}
+h1 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+}
+
+h1::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 210px;   
+  height: 4px;   
+  background: #FF7A00;  
+  border-radius: 2px;
+}
+.pravii-block {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  font-family: 'Mulish', sans-serif;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 18px;
+  color: #333;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #FF7A00;
+}
+
+.order {
+  background: #FF7A00;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.order:hover {
+  background-color: #e96b00;
+}
+
+.wow {
+  position: relative;
+  background-image: url(./pizza.png);
+  background-size: cover;
+  height: 45vw;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.wow::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #FF7A00;
+  border-radius: 2px;
+}
+
+.blur{
+  background-color:rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(5px);
+  z-index: 1;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+}
+
+.wow-int {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  width: 100%;
+}
+
+.wow-text {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  margin-left: auto;
+}
+
+.wow-text h1 {
+  font-size: 3vw;
+  line-height: 1.2;
+  max-width: 500px;
+  color: aliceblue;
+}
+
+.menu-but {
+  background: #FF7A00;
+  color: #fff;
+  border: none;
+  padding: 16px 36px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-right: auto;
+}
+
+.menu-but:hover {
+  background-color: #e96b00;
+}
+
+.wow img {
+  display: flex;
+  width: 50vw;
+  bottom: 0;
+  right: 0;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.wow-image img {
+  height: auto;
+  min-width: 30vh;
+}
+
+
+.menu {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.menu h1 {
+  margin-bottom: 50px;
+  font-size: 2.3rem;
+}
+
+.menu-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2rem;
+  justify-items: center;
+}
+
+.menu .container {
+  display: block;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 60px solid #FF7A00;
+  border-right: 60px solid transparent;
+  border-radius: 10px 0 0 0;
+  z-index: 1;
+}
+.card::after {
+  content: "";
+  position: absolute;
+  left: 10px; 
+  bottom: 10px; 
+  width: 14px;
+  height: 14px;
+  background: #FF7A00;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.badger{
+  background-color: #FF7A00;
+  border-radius: 15px;
+  padding: 5px;
+  font-size: 15px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.img-sore{
+  position: relative;
+  width: 100%;
+}
+.img-sore img{
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+.badge {
+  position: absolute;
+  padding: 5px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 12px;
+  color: #fff;
+  z-index: 5;
+  text-align: center;
+}
+
+.badge.percent {
+  top: 10px;
+  right: 10px;
+  background: #FF3B30;
+}
+
+.badge.top {
+  top: 10px;
+  left: 10px;
+  background: orangered;
+}
+
+.badge.special {
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  right: 0;
+  background: #FF9500;
+  text-align: center;
+  padding: 5px 12px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin: 10px 5px;
+}
+
+.card p {
+  font-size: 0.9em;
+  padding: 0 15px 15px;
+  color: #555;
+}
+
+.card button {
+  background-color: #FF7A00;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background-color: #e96b00;
+}
+
+@media (max-width: 900px) {
+  .menu-img {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-img {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 500px) {
+  .fixed-btn {
+    left: 20px;
+    right: auto;
+    bottom: 20px;
+  }
+}
+
+.our {
+  background: #FFF4E6;
+  padding: 100px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.our-text {
+  max-width: 600px;
+}
+
+
+.our-text h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.our-text p {
+  max-width: 500px;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.our-img img {
+  width: 420px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #FF7A00;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h1 {
+  margin-bottom: 10px;
+}
+.fixed-btn{
+  position: fixed;       
+  bottom: 25px;
+  right: 25px;
+  width: 90px;           
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25px;   
+  background: blue;   
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.25);
+  transition: 0.3s;
+  z-index: 4;
+}
+.fixed-btn:hover {
+  padding: 15px;
+  box-shadow: 0 6px 18px black
+}
